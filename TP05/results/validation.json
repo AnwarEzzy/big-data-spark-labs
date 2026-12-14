@@ -1,0 +1,232 @@
+{
+  "lecture_initiale": [
+    {
+      "camion_id": "C-102",
+      "chauffeur": "Karim",
+      "vitesse": 85.0,
+      "temperature_moteur": 92.0,
+      "ts": "2026-11-13T08:30:00"
+    },
+    {
+      "camion_id": "C-102",
+      "chauffeur": "Karim",
+      "vitesse": 95.0,
+      "temperature_moteur": 95.0,
+      "ts": "2026-11-13T08:32:00"
+    }
+  ],
+  "alertes_etape2": [
+    {
+      "key": "C-207",
+      "value": "{\"camion_id\":\"C-207\",\"chauffeur\":\"Sara\",\"vitesse\":125.0,\"temperature_moteur\":98.0,\"ts\":\"2026-11-13T08:33:00\"}",
+      "offset": 0
+    },
+    {
+      "key": "C-207",
+      "value": "{\"camion_id\":\"C-207\",\"chauffeur\":\"Sara\",\"vitesse\":80.0,\"temperature_moteur\":108.5,\"ts\":\"2026-11-13T08:36:00\"}",
+      "offset": 1
+    }
+  ],
+  "statistiques_5_messages": [
+    {
+      "debut": "2026-11-13 08:30:00",
+      "fin": "2026-11-13 08:35:00",
+      "camion_id": "C-102",
+      "vitesse_moy": 90.0,
+      "temp_max": 95.0
+    },
+    {
+      "debut": "2026-11-13 08:30:00",
+      "fin": "2026-11-13 08:35:00",
+      "camion_id": "C-207",
+      "vitesse_moy": 125.0,
+      "temp_max": 98.0
+    },
+    {
+      "debut": "2026-11-13 08:35:00",
+      "fin": "2026-11-13 08:40:00",
+      "camion_id": "C-207",
+      "vitesse_moy": 80.0,
+      "temp_max": 108.5
+    },
+    {
+      "debut": "2026-11-13 08:50:00",
+      "fin": "2026-11-13 08:55:00",
+      "camion_id": "C-102",
+      "vitesse_moy": 70.0,
+      "temp_max": 90.0
+    }
+  ],
+  "alertes_apres_renvoi": [
+    {
+      "key": "C-207",
+      "value": "{\"camion_id\":\"C-207\",\"chauffeur\":\"Sara\",\"vitesse\":125.0,\"temperature_moteur\":98.0,\"ts\":\"2026-11-13T08:33:00\"}",
+      "offset": 0
+    },
+    {
+      "key": "C-207",
+      "value": "{\"camion_id\":\"C-207\",\"chauffeur\":\"Sara\",\"vitesse\":80.0,\"temperature_moteur\":108.5,\"ts\":\"2026-11-13T08:36:00\"}",
+      "offset": 1
+    },
+    {
+      "key": "C-207",
+      "value": "{\"camion_id\":\"C-207\",\"chauffeur\":\"Sara\",\"vitesse\":125.0,\"temperature_moteur\":98.0,\"ts\":\"2026-11-13T08:33:00\"}",
+      "offset": 2
+    },
+    {
+      "key": "C-207",
+      "value": "{\"camion_id\":\"C-207\",\"chauffeur\":\"Sara\",\"vitesse\":80.0,\"temperature_moteur\":108.5,\"ts\":\"2026-11-13T08:36:00\"}",
+      "offset": 3
+    }
+  ],
+  "watermark": {
+    "avant_retard": "2026-11-13T08:40:00.000Z",
+    "retard_visible_complete": 1,
+    "retard_visible_append": 0,
+    "rejets_append": 1,
+    "fenetres_finalisees_append": 3
+  },
+  "validation": "Toutes les assertions et la référence Python indépendante ont réussi.",
+  "envois": [
+    {
+      "phase": "avant_q1",
+      "offset": 0,
+      "partition": 0,
+      "message": {
+        "camion_id": "C-102",
+        "chauffeur": "Karim",
+        "vitesse": 85.0,
+        "temperature_moteur": 92.0,
+        "ts": "2026-11-13T08:30:00"
+      }
+    },
+    {
+      "phase": "test_lecture_M1_M2",
+      "offset": 1,
+      "partition": 0,
+      "message": {
+        "camion_id": "C-102",
+        "chauffeur": "Karim",
+        "vitesse": 85.0,
+        "temperature_moteur": 92.0,
+        "ts": "2026-11-13T08:30:00"
+      }
+    },
+    {
+      "phase": "test_lecture_M1_M2",
+      "offset": 2,
+      "partition": 0,
+      "message": {
+        "camion_id": "C-102",
+        "chauffeur": "Karim",
+        "vitesse": 95.0,
+        "temperature_moteur": 95.0,
+        "ts": "2026-11-13T08:32:00"
+      }
+    },
+    {
+      "phase": "test_alertes_M3_M4",
+      "offset": 3,
+      "partition": 0,
+      "message": {
+        "camion_id": "C-207",
+        "chauffeur": "Sara",
+        "vitesse": 125.0,
+        "temperature_moteur": 98.0,
+        "ts": "2026-11-13T08:33:00"
+      }
+    },
+    {
+      "phase": "test_alertes_M3_M4",
+      "offset": 4,
+      "partition": 0,
+      "message": {
+        "camion_id": "C-207",
+        "chauffeur": "Sara",
+        "vitesse": 80.0,
+        "temperature_moteur": 108.5,
+        "ts": "2026-11-13T08:36:00"
+      }
+    },
+    {
+      "phase": "test_statistiques_M1_a_M5",
+      "offset": 5,
+      "partition": 0,
+      "message": {
+        "camion_id": "C-102",
+        "chauffeur": "Karim",
+        "vitesse": 85.0,
+        "temperature_moteur": 92.0,
+        "ts": "2026-11-13T08:30:00"
+      }
+    },
+    {
+      "phase": "test_statistiques_M1_a_M5",
+      "offset": 6,
+      "partition": 0,
+      "message": {
+        "camion_id": "C-102",
+        "chauffeur": "Karim",
+        "vitesse": 95.0,
+        "temperature_moteur": 95.0,
+        "ts": "2026-11-13T08:32:00"
+      }
+    },
+    {
+      "phase": "test_statistiques_M1_a_M5",
+      "offset": 7,
+      "partition": 0,
+      "message": {
+        "camion_id": "C-207",
+        "chauffeur": "Sara",
+        "vitesse": 125.0,
+        "temperature_moteur": 98.0,
+        "ts": "2026-11-13T08:33:00"
+      }
+    },
+    {
+      "phase": "test_statistiques_M1_a_M5",
+      "offset": 8,
+      "partition": 0,
+      "message": {
+        "camion_id": "C-207",
+        "chauffeur": "Sara",
+        "vitesse": 80.0,
+        "temperature_moteur": 108.5,
+        "ts": "2026-11-13T08:36:00"
+      }
+    },
+    {
+      "phase": "test_statistiques_M1_a_M5",
+      "offset": 9,
+      "partition": 0,
+      "message": {
+        "camion_id": "C-102",
+        "chauffeur": "Karim",
+        "vitesse": 70.0,
+        "temperature_moteur": 90.0,
+        "ts": "2026-11-13T08:50:00"
+      }
+    },
+    {
+      "phase": "controle_retard_08h00",
+      "offset": 10,
+      "partition": 0,
+      "message": {
+        "camion_id": "C-RETARD",
+        "chauffeur": "Test",
+        "vitesse": 10.0,
+        "temperature_moteur": 75.0,
+        "ts": "2026-11-13T08:00:00"
+      }
+    }
+  ],
+  "environnement": {
+    "spark": "4.0.0",
+    "python": "3.13.5",
+    "application": "TP-Camions-Simple",
+    "run": "1fe18afb2a09",
+    "timezone": "UTC"
+  },
+  "arret_propre": true
+}

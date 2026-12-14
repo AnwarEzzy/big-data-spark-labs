@@ -14,3 +14,4 @@ Each practical assignment is organized in a separate folder.
 | [TP02](TP02/) | Apache Spark Core: key-value RDDs and sales analysis | [Executed notebook](TP02/TP2_Anwar_Ezzirani_G4.ipynb) · [PDF report](TP02/Compte_rendu_TP2_Anwar_Ezzirani_G4.pdf) |
 | [TP03](TP03/) | Spark SQL, DataFrames, data sources, and RDD conversions | [Executed notebook](TP03/TP3.ipynb) · [PDF report](TP03/Compte_rendu_TP3_Anwar_Ezzirani_G4.pdf) |
 | [TP04](TP04/) | E-commerce sales: cleaning, SQL, windows, optimization, and Parquet | [Executed notebook](TP04/TP4_Anwar_Ezzirani_G4.ipynb) · [PDF report](TP04/Compte_rendu_TP4_Anwar_Ezzirani_G4.pdf) · [CSV](TP04/Rapport_CA_TP4_Anwar_Ezzirani_G4.csv) |
+| [TP05](TP05/) | Kafka and Spark Structured Streaming: truck telemetry, alerts, windows, and watermarks | [Executed notebook](TP05/tp_streaming.ipynb) · [PDF report](TP05/Compte_rendu_TP05_Anwar_Ezzirani_G4.pdf) |

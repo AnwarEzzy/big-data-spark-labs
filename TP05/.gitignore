@@ -1,0 +1,9 @@
+artifacts/
+checkpoints/
+.ipynb_checkpoints/
+__pycache__/
+scripts/prepare_export.py
+scripts/capture_final_recovery.py
+scripts/finish_review.py
+scripts/register_tp05.py
+scripts/review_delivery.py

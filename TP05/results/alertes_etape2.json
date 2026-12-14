@@ -1,0 +1,12 @@
+[
+  {
+    "key": "C-207",
+    "value": "{\"camion_id\":\"C-207\",\"chauffeur\":\"Sara\",\"vitesse\":125.0,\"temperature_moteur\":98.0,\"ts\":\"2026-11-13T08:33:00\"}",
+    "offset": 0
+  },
+  {
+    "key": "C-207",
+    "value": "{\"camion_id\":\"C-207\",\"chauffeur\":\"Sara\",\"vitesse\":80.0,\"temperature_moteur\":108.5,\"ts\":\"2026-11-13T08:36:00\"}",
+    "offset": 1
+  }
+]
